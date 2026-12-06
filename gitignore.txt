@@ -1,0 +1,28 @@
+# Папки сборки CMake (самое главное!)
+cmake-build-*/
+build/
+out/
+
+# Файлы IDE (CLion, VS Code, Visual Studio)
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Скомпилированные бинарники и объектные файлы
+*.exe
+*.out
+*.o
+*.obj
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Файлы, которые генерирует CMake внутри папки сборки
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
